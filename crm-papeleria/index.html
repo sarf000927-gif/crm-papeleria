@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CRM Papelería</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Pedidos de la papelería</h1>
+<details id="alta">
+<summary>Añadir cliente</summary>
+<form id="form">
+<input name="nombre" placeholder="Nombre" required>
+<input name="telefono" type="tel" placeholder="WhatsApp con prefijo, ej. +34 600 000 000" required>
+<input name="pedido" placeholder="Pedido (ej. 50 copias y anillado)">
+<select name="estado"></select>
+<button>Guardar cliente</button>
+</form>
+</details>
+<input id="buscar" type="search" placeholder="Buscar por nombre, teléfono o pedido">
+<select id="filtro"><option value="">Todos los estados</option></select>
+<ul id="lista"></ul>
+<details>
+<summary>Mensajes y copia de seguridad</summary>
+<p>Usa {nombre} y {pedido} dentro de los mensajes.</p>
+<div id="plantillas"></div>
+<button id="exportar" type="button">Descargar copia</button>
+<label>Restaurar copia <input id="importar" type="file" accept=".json"></label>
+</details>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
